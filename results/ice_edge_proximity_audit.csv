@@ -1,0 +1,5 @@
+ice_proximity,lakes,points,shallow_prior_rmse_c,shallow_adap_rmse_c,delta_rmse_c,skin_minus_obs_bias_c
+0-14 d (Ice margin),8,4667,1.6582,1.2906,-0.3677,0.025
+15-30 d (Transition),8,2789,1.8585,1.4208,-0.4378,0.204
+31-60 d (Mid open),7,3346,1.8512,1.4522,-0.399,0.342
+>60 d (Peak open),5,1972,2.0417,1.4423,-0.5994,0.264

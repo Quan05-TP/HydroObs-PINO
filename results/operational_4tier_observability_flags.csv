@@ -1,0 +1,5 @@
+tier,points,share_pct,lakes,median_depth_m,mean_g_adap,mean_prior_spread_c,mae_c,rmse_c,pct_err_over_2c,mean_sigma_c,cov_90_pct,width_90_c
+Tier 1: Same-Day TIR Epilimnion,15449,24.7,9,6.0,0.728,1.052,1.016,1.35,12.4,1.377,87.7,4.392
+Tier 2: Thermal-Memory / Transition,3416,5.5,9,8.0,0.551,1.073,1.374,1.8,23.7,1.513,81.0,4.821
+Tier 3: Prior-Dominated (High Consensus),32590,52.1,11,17.0,0.001,0.47,1.159,1.475,16.0,1.593,92.2,5.082
+Tier 4: Prior-Dominated (High Uncertainty),11038,17.7,11,20.0,0.005,1.949,1.421,1.759,25.9,1.854,92.2,5.908

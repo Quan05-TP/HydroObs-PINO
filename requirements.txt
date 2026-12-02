@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+xarray>=2023.12
+netCDF4>=1.6
+pyarrow>=14.0
+openpyxl>=3.1
+xlrd>=2.0.1
+Pillow>=10.0

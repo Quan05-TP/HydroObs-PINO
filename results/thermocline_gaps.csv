@@ -1,0 +1,8 @@
+method,positives,hits,negatives,false_alarms,recall_pct,fpr_pct,precision_pct,f1_pct,tde_m
+satellite_off_c,61,5,171,28,8.2,16.4,15.2,10.6,3.44
+v29_decay,61,4,171,16,6.6,9.4,20.0,9.9,2.5
+candidate_off,61,12,171,32,19.7,18.7,27.3,22.9,2.25
+memory_decay,61,15,171,32,24.6,18.7,31.9,27.8,2.23
+prior_uni,61,11,171,32,18.0,18.7,25.6,21.2,2.31
+ablation_static_gain,61,21,171,27,34.4,15.8,43.8,38.5,1.85
+hydroobs_uni,61,9,171,40,14.8,23.4,18.4,16.4,2.43

@@ -1,0 +1,4 @@
+sensor,pixel_km,c_shore_calibrated,c_shore_q25,c_shore_q75,area_thresh_10core_km2,area_thresh_1core_km2,tp202_eligible_10core,tp202_total,tp202_pct_eligible,tp202_area_pct_eligible
+MODIS / ESA CCI (1000 m),1.0,2.482,2.054,3.655,31.856,12.123,185,199,93.0,99.5
+Landsat 8/9 TIRS (100 m),0.1,2.482,2.054,3.655,0.319,0.121,199,199,100.0,100.0
+SDGSAT-1 TIS (30 m),0.03,2.482,2.054,3.655,0.029,0.011,199,199,100.0,100.0

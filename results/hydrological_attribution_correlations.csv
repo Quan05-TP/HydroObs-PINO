@@ -1,0 +1,21 @@
+covariate,label,target,spearman_r,p_val,n
+prior_shallow_rmse_c,Prior 0-10 m RMSE (deg C),Active-Day TIR Gain (HydroObs),0.6,0.0876,9
+prior_shallow_rmse_c,Prior 0-10 m RMSE (deg C),Short-Gap TIR Gain (PINO),0.857,0.0065,8
+sdd_2010_2018_m,Landsat Secchi Depth SDD (m),Active-Day TIR Gain (HydroObs),-0.017,0.9661,9
+sdd_2010_2018_m,Landsat Secchi Depth SDD (m),Short-Gap TIR Gain (PINO),0.643,0.0856,8
+kd_landsat_m_inv,Optical Attenuation Kd (m^-1),Active-Day TIR Gain (HydroObs),0.017,0.9661,9
+kd_landsat_m_inv,Optical Attenuation Kd (m^-1),Short-Gap TIR Gain (PINO),-0.643,0.0856,8
+salinity_gkg,Salinity (g kg^-1),Active-Day TIR Gain (HydroObs),-0.36,0.3415,9
+salinity_gkg,Salinity (g kg^-1),Short-Gap TIR Gain (PINO),-0.156,0.7128,8
+max_depth_m,Max Depth H (m),Active-Day TIR Gain (HydroObs),0.117,0.765,9
+max_depth_m,Max Depth H (m),Short-Gap TIR Gain (PINO),0.31,0.4556,8
+mean_depth_m,Mean Depth z_bar (m),Active-Day TIR Gain (HydroObs),-0.067,0.8647,9
+mean_depth_m,Mean Depth z_bar (m),Short-Gap TIR Gain (PINO),0.31,0.4556,8
+area_km2,Lake Area A (km^2),Active-Day TIR Gain (HydroObs),-0.2,0.6059,9
+area_km2,Lake Area A (km^2),Short-Gap TIR Gain (PINO),-0.548,0.16,8
+obs_frac_0_10m,Sampling Fraction <=10 m,Active-Day TIR Gain (HydroObs),-0.117,0.765,9
+obs_frac_0_10m,Sampling Fraction <=10 m,Short-Gap TIR Gain (PINO),-0.071,0.8665,8
+jja_wind_ms,Summer Mean Wind (m/s),Active-Day TIR Gain (HydroObs),-0.762,0.0171,9
+jja_wind_ms,Summer Mean Wind (m/s),Short-Gap TIR Gain (PINO),-0.563,0.1463,8
+ice_days_yr,Annual Ice Duration (d/yr),Active-Day TIR Gain (HydroObs),-0.5,0.1705,9
+ice_days_yr,Annual Ice Duration (d/yr),Short-Gap TIR Gain (PINO),0.167,0.6932,8

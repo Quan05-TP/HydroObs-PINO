@@ -1,0 +1,22 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Raw MODIS GeoTIFF tile cache (79 MB; summarised into data/inputs/modis_daynight_multilake.csv)
+data/modis_daynight_cache/
+
+# Derived intermediate data files regenerated automatically by `python reproduce_all.py`
+data/daily_weather_11lakes.parquet
+data/modis_daynight_enriched.parquet
+data/modis_daynight_multilake.csv
+data/regional_hydroobs_predictions.parquet
+data/regional_modis_benchmark_points.parquet
+data/regional_uq_predictions.parquet
+
+# Unpublished manuscript & LaTeX build artifacts (kept locally only)
+paper/

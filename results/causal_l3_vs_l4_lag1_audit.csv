@@ -1,0 +1,7 @@
+product,matched_lag1_pairs,day_to_day_rmsd_c,day_to_day_mae_c,cci_same_pairs_rmsd_c,lag1_corr
+ESA CCI L4 (DINEOF),114,0.6134,0.4583,0.6134,0.9859
+MODIS L3 Day Raw (Causal),91,1.6322,1.2094,0.5218,0.9229
+MODIS L3 Day DWL-Corr (Causal),91,1.2638,0.9567,0.5218,0.9518
+MODIS L3 Night Raw (Causal),77,1.1478,0.7905,0.4682,0.9472
+MODIS L3 Night Corr (Causal),77,1.0613,0.7748,0.4682,0.9622
+MODIS L3 Day+Night Fused (Causal),107,1.179,0.8426,0.5764,0.9576

@@ -1,0 +1,6 @@
+covariate,pearson_r_with_dwl,n
+sw_day_wm2,0.1583,381
+wind_day_ms,-0.3069,381
+dwl_index,0.131,381
+kd_landsat_m_inv,-0.1575,381
+day_hour_lt,0.0552,381
