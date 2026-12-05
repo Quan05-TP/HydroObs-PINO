@@ -559,6 +559,9 @@ def evaluate_paiku_disjoint(fold_params_df: pd.DataFrame) -> pd.DataFrame:
     pk["adaptive"] = apply_convective_stability(pk, pk["adaptive"].to_numpy(), el)
 
     sub = pk[pk.gap_eligible].copy()
+    sub[["lake_id", "station", "date", "depth_m", "observed_c", "prior", "decay", "undamped", "adaptive"]].to_parquet(
+        RESULTS / "paiku_disjoint_comparison.parquet", index=False
+    )
     arms = ["prior", "decay", "undamped", "adaptive"]
     rows = []
     for label, g in [("both", sub), *list(sub.groupby("station"))]:

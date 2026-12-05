@@ -20,6 +20,14 @@ Satellite thermal infrared (TIR) sensors measure only the sub-millimeter skin te
 
 ![HydroObs-PINO Architecture](figures/fig2_framework_architecture.png)
 
+### Flagship Benchmark & Independent Verification Gallery
+
+| Regional 11-Lake LOLO & Peer-Model Raincloud | Independent External & Disjoint Profile Checks |
+|---|---|
+| ![Benchmark Raincloud & Scatters](figures/fig3_assimilation_benchmark_seasons.png) | ![Qinghai & Disjoint Paiku Profiles](figures/fig8_external_qinghai_profiles.png) |
+
+*(Complete 11-lake held-out seasonal scatter gallery available at [`figures/figS1_all11_lakes_test_scatter.png`](figures/figS1_all11_lakes_test_scatter.png).)*
+
 ---
 
 ## Quickstart: One-Command Full Reproduction
